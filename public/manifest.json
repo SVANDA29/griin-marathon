@@ -1,0 +1,22 @@
+{
+  "name": "Griin Marathon Anvers 2026",
+  "short_name": "Marathon",
+  "description": "Entraînement Sub-4h Marathon Anvers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F4F6",
+  "theme_color": "#FC4C02",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
