@@ -3,7 +3,7 @@ import { getAthleteActivities, formatActivity, refreshAccessToken } from '@/lib/
 import { cookies } from 'next/headers';
 
 export async function GET(req: NextRequest) {
-  const cookieStore = cookies();
+  const cookieStore = await cookies();
   let accessToken = cookieStore.get('strava_access_token')?.value;
   const refreshToken = cookieStore.get('strava_refresh_token')?.value;
 
